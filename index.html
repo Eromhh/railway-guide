@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Помощник ДНЦ / ДСП</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f8f9fa;
+    }
+    header {
+      background: #0057b7;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 1.4em;
+      margin-bottom: 5px;
+    }
+    header a {
+      color: #ffd700;
+      text-decoration: none;
+    }
+    .logo {
+      max-width: 100px;
+      margin: 0 auto 10px;
+    }
+    .main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 15px;
+    }
+    .link {
+      background: #e9ecef;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .link h2 {
+      color: #0057b7;
+      margin-bottom: 10px;
+    }
+    .link ol {
+      margin-left: 20px;
+    }
+    .link a {
+      color: #0057b7;
+      text-decoration: none;
+    }
+    .link a:hover {
+      text-decoration: underline;
+    }
+    .article {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .article h2 {
+      color: #d32f2f;
+      margin-bottom: 15px;
+      font-size: 1.3em;
+      border-bottom: 2px solid #ffcc00;
+      padding-bottom: 5px;
+    }
+    .section_block {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .section_block img {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+    .section_block p {
+      font-size: 1em;
+      color: #444;
+    }
+    @media (max-width: 480px) {
+      .section_block {
+        gap: 8px;
+      }
+      .section_block img {
+        width: 28px;
+        height: 28px;
+      }
+      .section_block p {
+        font-size: 0.95em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Заголовок -->
+  <header id="start">
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="60" height="60" fill="#ffd700">
+        <path d="M304 0,-96 0,-96 256,0 448,301 502,512 448,512 0,304 0z" fill="#0057b7"/>
+      </svg>
+    </div>
+    <h1>Помощник в нестандартных ситуациях<br> для <a href="#dnc">ДНЦ</a> и <a href="#dsp">ДСП</a></h1>
+  </header>
+
+  <!-- Основное содержание -->
+  <div class="main">
+
+    <div class="link">
+      <h2>Содержание:</h2>
+      <p><strong>Диспетчер поездной (ДНЦ)</strong></p>
+      <ol class="link_box">
+        <li><a href="#dnc2">При получении информации о невозможности перевода стрелки</a></li>
+        <li><a href="#dnc11">При обнаружении неисправности СЦБ на перегоне</a></li>
+        <li><a href="#dnc16">При движении поезда с юзом или ударами колес</a></li>
+      </ol>
+      <p><strong>Дежурный по станции (ДСП)</strong></p>
+      <ol start="4" class="link_box">
+        <li><a href="#dsp4">При усилении ветра свыше 15 м/с</a></li>
+        <li><a href="#dsp5">При остановке поезда из-за тормозов</a></li>
+        <li><a href="#dsp7">При повреждении контактной сети</a></li>
+      </ol>
+    </div>
+
+    <!-- Карточка ДНЦ 2 -->
+    <div class="article">
+      <h2 id="dnc2">При получении информации о невозможности перевода централизованной стрелки</h2>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/red_train.png" alt="Поезд">
+        <p>Дать команду на остановку поезда, под которым стрелка потеряла контроль. Прекратить движение по маршрутам без контроля положения стрелки.</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/pen.png" alt="Запись">
+        <p>Оформить запись в журнале формы ДУ-46 и пометку в АС ГИД «Урал-ВНИИЖТ».</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/telephone.png" alt="Связь">
+        <p>Сообщить ДГП РУ, причастным дежурным ТЧЭ, ЛВОК, ВЧДЭ, ТЧприг и др.</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/2_people.png" alt="Совместно">
+        <p>Совместно с ДГП РУ определить порядок пропуска поездов и аварийно-восстановительных работ.</p>
+      </div>
+    </div>
+
+    <!-- Карточка ДНЦ 11 -->
+    <div class="article">
+      <h2 id="dnc11">При обнаружении неисправности СЦБ на перегоне</h2>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/red_train.png" alt="Поезд">
+        <p>Исключить отправление поездов на путь перегона с неисправностью. При необходимости — на соседние пути.</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/speker.png" alt="Связь">
+        <p>Сообщить ТЧМ ранее отправленных поездов о повреждении (особенно по соседним путям).</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/2_people.png" alt="Совместно">
+        <p>Совместно с ДГП РУ определить порядок пропуска поездов и восстановления.</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/gid_record.png" alt="Запись">
+        <p>Оформить пометку в АС ГИД «Урал-ВНИИЖТ», при ДЦ — в ДУ-46.</p>
+      </div>
+    </div>
+
+    <!-- Карточка ДНЦ 16 -->
+    <div class="article">
+      <h2 id="dnc16">При получении информации о поезде, идущем юзом или с ударами</h2>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/stop_train.png" alt="Остановка">
+        <p>Принять меры к остановке поезда и его осмотру.</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/red_train.png" alt="Поезд">
+        <p>Исключить отправление поездов попутного направления.</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/speker.png" alt="Связь">
+        <p>Предупредить ТЧМ ранее отправленных поездов (особенно по соседним путям).</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/2_people.png" alt="Совместно">
+        <p>Совместно с ДГП РУ определить дальнейший порядок следования и пропуска.</p>
+      </div>
+    </div>
+
+    <!-- Карточка ДСП 4 -->
+    <div class="article">
+      <h2 id="dsp4">При усилении ветра свыше 15 м/с</h2>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/pen.png" alt="Запись">
+        <p>Сделать запись в журнале учета тормозных башмаков.</p>
+      </div>
+      <div class="section_block">
+        <img src="https://cdrb.ru/avs/img/error.png" alt="Запрещается">
+        <p>Запрещается отвлекать ТЧМ, сообщившего о вынужденной остановке, в течение 10 минут.</p>
+      </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer style="text-align: center; margin-top: 30px; color: #666; font-size: 0.9em;">
+      &copy; 2025 | Для внутреннего использования
+    </footer>
+
+  </div>
+</body>
+</html>
